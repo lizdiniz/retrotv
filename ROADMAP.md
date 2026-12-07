@@ -1,16 +1,15 @@
 # ROADMAP.md
 
 ## Now
-- **Stable core**: Server, kids view, parent console, and video playback working with stdlib only.
-- **Data integrity**: Ensure `data/db.json` remains the single source of truth for schedule/library/breaks.
-- **Monitor repository**: Address any new issues or stale branches as per the weekly digest.
+- Ship stable v1.0 with all Phase 1 features (server, kids/parent views, video playback, breaks, PIN auth).
+- Monitor for new issues (current repo has no activity).
 
 ## Next
-- **TV-Guide grid**: Implement a weekly grid in the parent view showing what’s on each channel per time slot.
-- **Recurring blocks**: Add support for daily/weekly recurring schedule entries (e.g., "cartoons every Saturday at 9am").
-- **Remote control page**: Create a dedicated phone-friendly page for channel up/down and volume controls.
+- Phase 2: TV-Guide grid (what's on tonight/week) in parent view.
+- Phase 2: Recurring daily blocks (e.g., "cartoons every Sat 9am").
+- Phase 2: "Remote control" phone page (channel up/down, volume).
 
 ## Later
-- **Profiles and limits**: Add multiple kid profiles with PINs and configurable viewing-time limits.
-- **Casting support**: Enable Chromecast/AirPlay-style casting of the kids' screen for easier sharing.
-- **Enhanced breaks**: Allow custom break screens (e.g., animated GIFs or static images) and more break types (e.g., "Snack Time" with a timer).
+- Phase 3: Multiple profiles/per-kid PINs + viewing-time limits.
+- Phase 3: Chromecast/AirPlay-style casting of the kids screen.
+- Clean up stale branches and review repository tidiness.
