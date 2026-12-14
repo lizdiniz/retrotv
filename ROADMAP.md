@@ -1,15 +1,16 @@
-# ROADMAP.md
+# RetroTV Roadmap
 
 ## Now
-- Ship stable v1.0 with all Phase 1 features (server, kids/parent views, video playback, breaks, PIN auth).
-- Monitor for new issues (current repo has no activity).
+- **Stable core**: Python 3 stdlib server, `/` kids view, `/parent` console, video playback via `media/`, and break/off-air handling.
+- **Data persistence**: `data/db.json` for library, schedule, breaks, and channels.
+- **PIN auth**: Default `1234` for parent view; no cloud dependencies.
 
 ## Next
-- Phase 2: TV-Guide grid (what's on tonight/week) in parent view.
-- Phase 2: Recurring daily blocks (e.g., "cartoons every Sat 9am").
-- Phase 2: "Remote control" phone page (channel up/down, volume).
+- **TV-Guide grid**: Add a `/guide` page in parent view showing what's on per channel/time.
+- **Recurring blocks**: Support daily/weekly recurring schedule entries (e.g., "cartoons every Sat 9am").
+- **Remote control**: Create a phone-friendly `/remote` page for channel up/down and volume.
 
 ## Later
-- Phase 3: Multiple profiles/per-kid PINs + viewing-time limits.
-- Phase 3: Chromecast/AirPlay-style casting of the kids screen.
-- Clean up stale branches and review repository tidiness.
+- **Profiles & limits**: Multiple kid profiles with PINs and viewing-time restrictions.
+- **Casting**: Add Chromecast/AirPlay support for the kids screen.
+- **Cleanup**: Review and archive stale branches; monitor for new issues during quiet periods.
